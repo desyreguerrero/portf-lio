@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Desyrê Guerrero</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FFFFFF;
+            color: #616161;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .font-arimo { font-family: 'Arimo', sans-serif; }
+        .bg-brand-pink { background-color: #DE558D; }
+        .text-brand-pink { color: #DE558D; }
+        .bg-brand-green { background-color: #4FC4A0; }
+        .text-brand-green { color: #4FC4A0; }
+        .brand-box {
+            border: 2px solid #000;
+            box-shadow: 5px 5px 0px #000;
+            transition: all 0.2s ease-in-out;
+        }
+        .brand-box:hover {
+            transform: translate(5px, 5px);
+            box-shadow: 0 0 0 #000;
+        }
+        .highlight {
+            background-image: linear-gradient(120deg, #D4FFF2 0%, #FFD3E5 100%);
+            background-repeat: no-repeat;
+            background-size: 100% 0.3em;
+            background-position: 0 88%;
+            transition: background-size 0.3s ease-in;
+        }
+        .highlight:hover {
+            background-size: 100% 88%;
+        }
+        .section-title-highlight {
+            background-image: linear-gradient(120deg, #D4FFF2 0%, #FFD3E5 100%);
+            background-repeat: no-repeat;
+            background-size: 100% 40%;
+            background-position: 0 88%;
+            padding-bottom: 8px;
+        }
+        .brand-gradient-bg {
+             background-image: linear-gradient(120deg, #D4FFF2 0%, #FFD3E5 100%);
+        }
+        
+        .brand-box-white {
+            border: 2px solid #fff;
+            box-shadow: 5px 5px 0px #fff;
+            transition: all 0.2s ease-in-out;
+        }
+        .brand-box-white:hover {
+            transform: translate(5px, 5px);
+            box-shadow: 0 0 0 #fff;
+        }
+        .brand-box-pink {
+            border: 2px solid #DE558D;
+            box-shadow: 5px 5px 0px #DE558D;
+            transition: all 0.2s ease-in-out;
+        }
+        .brand-box-pink:hover {
+            transform: translate(5px, 5px);
+            box-shadow: 0 0 0 #DE558D;
+        }
+    </style>
+</head>
+<body class="bg-white">
+
+    <!-- Header -->
+    <header class="sticky top-0 bg-white/90 backdrop-blur-md z-50 border-b border-gray-200">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center max-w-7xl">
+            <h1 class="text-3xl font-black text-black tracking-tighter">Desy<span class="text-brand-pink">.</span></h1>
+            <nav class="hidden md:flex space-x-10 items-center font-arimo text-sm">
+                <a href="#sobre" class="hover:text-brand-pink transition-colors">Sobre</a>
+                <a href="#cases" class="hover:text-brand-pink transition-colors">Cases de Sucesso</a>
+                <a href="#projetos" class="hover:text-brand-pink transition-colors">Projetos</a>
+                <a href="#experiencia" class="hover:text-brand-pink transition-colors">Experiência</a>
+                <a href="#contato" class="hover:text-brand-pink transition-colors">Contato</a>
+            </nav>
+            <a href="https://www.linkedin.com/in/desyreguerrero/" target="_blank" class="hidden md:flex items-center gap-2 bg-brand-pink text-white px-6 py-2 rounded-full font-bold text-sm brand-box">
+                LinkedIn 
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="sobre" class="pt-16 pb-24 md:pt-20 md:pb-32">
+            <div class="container mx-auto px-6 max-w-7xl grid md:grid-cols-2 gap-16 items-center">
+                <div class="text-center md:text-left">
+                    <span class="font-arimo text-brand-pink font-bold">Product Marketing & Sales Enablement Specialist</span>
+                    <h2 class="text-5xl md:text-7xl font-black text-black leading-tight tracking-tighter mt-4">
+                        Olá, pode me chamar de <span class="highlight">Desy</span>.
+                    </h2>
+                    <p class="mt-8 text-lg text-gray-600 max-w-3xl mx-auto md:mx-0 font-arimo">
+                        Com mais de 5 anos de experiência em vendas B2B e 3 anos em Marketing de Produto, sou especialista em conectar produtos de alta tecnologia a mercados complexos. Minha paixão é traduzir capacidades técnicas em valor de negócio, capacitar times de venda e orquestrar lançamentos que geram receita e impacto.
+                    </p>
+                    <div class="mt-10 flex gap-4 justify-center md:justify-start">
+                        <a href="#contato" class="bg-brand-pink text-white px-8 py-3 rounded-full font-bold brand-box">Fale Comigo</a>
+                        <a href="#cases" class="bg-gray-100 text-black px-8 py-3 rounded-full font-bold brand-box">Cases de Sucesso</a>
+                    </div>
+                </div>
+                <div class="flex justify-center">
+                    <img src="https://i.imgur.com/RIyf3Jk.png" alt="Foto de Desyrê Guerrero" class="w-96 h-96 rounded-full object-cover brand-box">
+                </div>
+            </div>
+        </section>
+
+        <!-- Cases de Sucesso -->
+        <section id="cases" class="py-20 md:py-28 bg-gray-50">
+            <div class="container mx-auto px-6 max-w-7xl">
+                <div class="text-center max-w-3xl mx-auto">
+                    <h3 class="text-4xl md:text-5xl font-black text-black tracking-tighter"><span class="section-title-highlight">Cases de Sucesso</span></h3>
+                    <p class="mt-6 text-lg text-gray-600 font-arimo">Projetos onde minha atuação em estratégia, capacitação e Go-to-Market gerou resultados mensuráveis.</p>
+                </div>
+                <div id="cases-grid" class="mt-16 grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Cases de sucesso serão inseridos aqui pelo JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Elas que Lançam -->
+        <section id="comunidade-eql" class="py-20 md:py-28">
+            <div class="container mx-auto px-6 max-w-7xl">
+                <div class="grid md:grid-cols-2 gap-16 items-center">
+                    <div>
+                        <img src="https://elasquelancam.com.br/wp-content/uploads/2024/08/BRANDBOOK-1-300x169.png" alt="Logo da comunidade Elas que Lançam" class="h-12 w-auto mb-6">
+                        <h3 class="text-3xl font-bold text-black">Co-fundadora e líder de conteúdo da comunidade Elas que Lançam</h3>
+                        <div class="mt-4">
+                            <p class="font-arimo text-md text-gray-600 mb-4">Comunidade criada para apoiar e impulsionar mulheres que atuam em Product Marketing Management (PMM) no Brasil. A iniciativa nasceu com o propósito de gerar troca de conhecimento, conexões estratégicas e protagonismo feminino no mercado de tecnologia e marketing de produto.</p>
+                            <ul class="space-y-3">
+                                <li class="flex items-start gap-3"><span class="text-brand-pink font-bold mt-1">&rarr;</span><span class="font-arimo text-md text-gray-600"><strong>Crescimento orgânico e engajamento:</strong> em menos de 2 anos, a comunidade já reunia +1000 mulheres ativas em grupos de WhatsApp e 6.000 seguidores no LinkedIn</span></li>
+                                <li class="flex items-start gap-3"><span class="text-brand-pink font-bold mt-1">&rarr;</span><span class="font-arimo text-md text-gray-600"><strong>Atuação em rede:</strong> promoção de mentorias, eventos, diagnósticos e conteúdos colaborativos que fortalecem a representatividade feminina e ajudam profissionais em diferentes momentos de carreira</span></li>
+                                <li class="flex items-start gap-3"><span class="text-brand-pink font-bold mt-1">&rarr;</span><span class="font-arimo text-md text-gray-600"><strong>Posicionamento de referência:</strong> iniciativa reconhecida como uma das principais vozes do ecossistema de Product Marketing no Brasil, criando parceria com empresa de ensino relevantes no mercado como PM3, Product Marketing Alliance e Tera</span></li>
+                            </ul>
+                        </div>
+                        <a href="https://www.linkedin.com/company/elas-que-lan%C3%A7am/" target="_blank" rel="noopener noreferrer" class="mt-8 inline-block bg-brand-green text-white px-8 py-3 rounded-full font-bold brand-box self-start">
+                            Conheça a Comunidade
+                        </a>
+                    </div>
+                    <div class="flex items-center justify-center">
+                        <img src="https://i.imgur.com/BTc49IL.jpeg" alt="Foto da comunidade Elas que Lançam" class="rounded-2xl brand-box object-cover w-full max-h-[500px]">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projetos -->
+        <section id="projetos" class="py-20 md:py-28 bg-gray-50">
+            <div class="container mx-auto px-6 max-w-7xl">
+                <div class="text-center max-w-3xl mx-auto">
+                    <h3 class="text-4xl md:text-5xl font-black text-black tracking-tighter"><span class="section-title-highlight">Outros Projetos</span></h3>
+                </div>
+                <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
+                     <!-- Projetos serão inseridos aqui -->
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Experiência -->
+        <section id="experiencia" class="py-20 md:py-32 bg-white">
+            <div class="container mx-auto px-6 max-w-4xl">
+                <div class="text-center">
+                    <h3 class="text-4xl md:text-5xl font-black text-black tracking-tighter"><span class="section-title-highlight">Experiência Profissional</span></h3>
+                    <p class="mt-6 text-lg text-gray-600 font-arimo">Uma jornada focada em produtos B2B, GTM e capacitação de times de alta performance.</p>
+                </div>
+
+                <div class="mt-20 relative">
+                    <!-- A linha da timeline -->
+                    <div class="absolute left-4 w-0.5 h-full bg-gray-200"></div>
+
+                    <!-- Item da Timeline -->
+                    <div class="relative pl-12 mb-12">
+                        <div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-brand-pink border-4 border-white brand-box"></div>
+                        <div class="bg-white p-8 rounded-2xl brand-box">
+                             <h4 class="text-2xl font-bold text-black">Xertica.ai</h4>
+                             <p class="font-arimo text-brand-pink font-bold">Product Marketing & GTM Enablement Specialist</p>
+                             <p class="font-arimo text-sm text-gray-500">março de 2024 - Presente</p>
+                             <ul class="mt-4 space-y-2 list-disc list-inside font-arimo text-gray-600 text-sm">
+                                <li>Criação e liderança da área de Product Marketing do zero, atuando como braço estratégico do CRO (Chief Revenue Officer).</li>
+                                <li>Foco em produtos de IA e sistemas agenticos para verticais estratégicas: Jurídico, Justiça, Saúde, Financeiro e Governo.</li>
+                                <li>Implantação da operação de Sales Enablement, incluindo a estruturação do playbook de vendas para acelerar a performance comercial.</li>
+                                <li>Liderança em iniciativas de Go-To-Market (B2B & B2G) para o portfólio de Inteligência Artificial.</li>
+                             </ul>
+                        </div>
+                    </div>
+                     <!-- Item da Timeline -->
+                    <div class="relative pl-12 mb-12">
+                        <div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-gray-300 border-4 border-white brand-box"></div>
+                        <div class="bg-white p-8 rounded-2xl brand-box">
+                              <h4 class="text-2xl font-bold text-black">Engineering Brasil</h4>
+                              <p class="font-arimo text-gray-500 font-bold">Analista de Marketing de Produto Sênior</p>
+                              <p class="font-arimo text-sm text-gray-500">agosto de 2022 - março de 2024</p>
+                               <ul class="mt-4 space-y-2 list-disc list-inside font-arimo text-gray-600 text-sm">
+                                  <li>Lançamento de MVP no mercado com geração significativa de receita.</li>
+                                  <li>Condução de Lançamentos B2B Enterprise com geração de mais de 500 MQLs e 100 SQLs.</li>
+                                  <li>Captação de contas enterprise estratégicas como TIM, Sabesp, Volvo e CVC.</li>
+                              </ul>
+                        </div>
+                    </div>
+                    <!-- Item da Timeline -->
+                     <div class="relative pl-12">
+                        <div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-gray-300 border-4 border-white brand-box"></div>
+                        <div class="bg-white p-8 rounded-2xl brand-box">
+                             <h4 class="text-2xl font-bold text-black">Incal</h4>
+                             <p class="font-arimo text-gray-500 font-bold">GTM & Sales Enablement Analyst</p>
+                             <p class="font-arimo text-sm text-gray-500">maio de 2019 - agosto de 2022</p>
+                             <ul class="mt-4 space-y-2 list-disc list-inside font-arimo text-gray-600 text-sm">
+                                 <li>Criação de pitches, decks e narrativas de vendas.</li>
+                                 <li>Definição e validação de ICPs e personas.</li>
+                                 <li>Desenvolvimento de treinamentos para o time de vendas.</li>
+                                 <li>Produção de materiais de Sales Enablement para todo o funil.</li>
+                             </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section id="contato" class="bg-white">
+            <div class="container mx-auto px-6 py-20 md:py-28 max-w-7xl">
+                <div class="bg-black rounded-2xl p-10 md:p-16 text-center text-white relative overflow-hidden brand-box">
+                    <div class="relative z-10">
+                        <h3 class="text-4xl md:text-5xl font-black tracking-tighter">Vamos conversar?</h3>
+                        <p class="mt-4 text-lg max-w-2xl mx-auto text-gray-300 font-arimo">
+                           Estou sempre aberta a novos desafios e oportunidades para gerar impacto. Se você acredita que podemos colaborar, vamos tomar uma coquinha e falar sobre o futuro.
+                        </p>
+                        <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+                            <a href="mailto:desyreoliveira@gmail.com" class="inline-block bg-brand-pink text-white px-10 py-4 rounded-full text-lg font-bold brand-box-white">
+                                Enviar um e-mail
+                            </a>
+                             <a href="https://www.linkedin.com/in/desyreguerrero/" target="_blank" class="inline-block bg-white text-black px-10 py-4 rounded-full text-lg font-bold brand-box-pink">
+                                Me chame no LinkedIn
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="border-t border-gray-200">
+        <div class="container mx-auto px-6 py-8 text-center text-gray-500 font-arimo text-sm max-w-7xl">
+            <p>&copy; 2025 Desyrê Guerrero | Desenvolvido com a identidade visual da Carat.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const casesGrid = document.getElementById('cases-grid');
+
+            const cases = [
+                { 
+                    title: 'Otimização de Sales Enablement com IA', 
+                    result: '+1.000 consultas em 60 dias', 
+                    color: 'brand-pink',
+                    desafio: 'O portfólio extenso da empresa tornava o playbook comercial igualmente longo e complexo. Isso dificultava para a equipe de vendas encontrar, de forma rápida, o material mais adequado para cada situação de abordagem, desde um contato inicial até uma reunião estratégica.',
+                    acao: 'Foi desenvolvido um chatbot treinado com o playbook como base de conhecimento. A solução passou a responder dúvidas do time comercial em tempo real e indicar o material de vendas mais adequado para cada ocasião. Com isso, apoiava SDRs na criação de pitches de prospecção e qualificação, além de orientar vendedores na preparação de reuniões, trazendo mensagens consistentes e ajudando no contorno de objeções.',
+                    resultadoDetalhado: 'O uso do chatbot extrapolou o time comercial, alcançando também o marketing, que passou a utilizá-lo para criação de conteúdos, desenvolvimento de landing pages e preparação de materiais para eventos.'
+                },
+                { 
+                    title: 'Aumento de margem com defesa de inovação de produto em benefício fiscal', 
+                    result: '+R$ 1,5 Milhão em impostos recuperados', 
+                    color: 'brand-green',
+                    desafio: 'A empresa precisava reduzir custos e aumentar a margem de seus produtos, buscando alternativas que não comprometessem a qualidade ou o ritmo de inovação.',
+                    acao: 'Em colaboração com o departamento financeiro, a empresa foi submetida ao projeto de incentivo fiscal por inovação junto ao MCTI. Minha contribuição foi a elaboração de um dossiê detalhado dos produtos, demonstrando com clareza os aspectos inovadores que justificavam a elegibilidade ao benefício.',
+                    resultadoDetalhado: 'A iniciativa ampliou a margem dos produtos e liberou recursos para novos investimentos.'
+                },
+                { 
+                    title: 'Aumento de 5x na taxa de conversão em reunião dos SDRs', 
+                    result: 'Aumento de 5x na taxa de conversão em 2 dias', 
+                    color: 'brand-pink',
+                    desafio: 'O time de SDRs enfrentava baixa taxa de conversão em reuniões para os produtos da empresa, o que limitava o avanço no funil de vendas e comprometia a geração de pipeline qualificado.',
+                    acao: 'Desenvolvi do zero um aplicativo com IA em que o SDR preenchia os dados do cliente e do setor de atuação. A partir disso, a ferramenta gerava automaticamente um material personalizado, pronto para download e envio ao lead. O conteúdo já vinha alinhado à mensagem, posicionamento e benefícios da oferta, aumentando a relevância da abordagem.',
+                    resultadoDetalhado: 'A iniciativa representou um ganho expressivo de eficiência e impacto imediato no pipeline comercial.'
+                },
+                { 
+                    title: 'Ajuste de mensagem por vertical que aumentou a taxa de conversão de Landing Pages', 
+                    result: 'Aumento de 6x na taxa de conversão', 
+                    color: 'brand-green',
+                    desafio: 'As landing pages utilizadas em eventos apresentavam baixa taxa de conversão. Apesar do tráfego gerado pelas ativações, poucos visitantes deixavam seus dados, o que limitava o aproveitamento dos eventos para geração de leads qualificados e deixava o Custo Por Lead muito alto.',
+                    acao: 'O trabalho envolveu refinar a mensagem principal para evidenciar de forma clara a dor do cliente e mostrar como a solução atendia a essa necessidade. Além disso, a linguagem foi adaptada para ressoar com o segmento do público-alvo de cada evento, aumentando a personalização e a conexão da comunicação.',
+                    resultadoDetalhado: 'A iniciativa ampliou significativamente o volume de leads qualificados captados nas ativações.'
+                },
+                { 
+                    title: 'Estruturação de Sales Enablement que aumentou a geração de pipeline', 
+                    result: '+200% no pipeline em 4 meses', 
+                    color: 'brand-pink',
+                    desafio: 'O time comercial não estava preparado nem munido com materiais adequados sobre os produtos, o que dificultava a conversão de oportunidades e comprometia a performance de vendas.',
+                    acao: 'Foi desenvolvido um playbook de vendas completo, estruturado do zero, com a criação de materiais de apoio como battle cards, sales decks, one pagers e tutoriais práticos para execução de demos. Além disso, implementei um programa de treinamentos periódicos com o time comercial, segmentado por indústria/mercado atendido, garantindo alinhamento sobre como posicionar cada solução de forma eficaz.',
+                    resultadoDetalhado: 'A iniciativa elevou a satisfação média dos treinamentos para 94/100 (avaliação do time comercial) e consolidou a área de enablement como um dos pilares para o crescimento da empresa.'
+                },
+                { 
+                    title: 'Lançamento de MVP que superou metas de receita da empresa', 
+                    result: 'R$ 28 Milhões de receita no 2º ano', 
+                    color: 'brand-green',
+                    desafio: 'A empresa precisava encontrar product-market fit e lançar um novo MVP em um mercado altamente competitivo, no qual a diferenciação e a velocidade de execução seriam determinantes para o sucesso.',
+                    acao: 'Conduzi uma pesquisa de mercado aprofundada para mapear necessidades e oportunidades, elaborei o plano de Go-to-Market e preparei o time comercial com treinamentos específicos sobre o produto e seu posicionamento. Além disso, foram estruturadas estratégias de lançamento para acelerar a entrada no mercado e garantir tração desde os primeiros meses.',
+                    resultadoDetalhado: 'O produto alcançou R$ 12 milhões de receita já no primeiro ano, demonstrando rápida tração.'
+                }
+            ];
+            
+            cases.forEach((c) => {
+                const caseElement = document.createElement('div');
+                caseElement.className = 'bg-white p-8 rounded-2xl brand-box h-full flex flex-col text-left';
+                caseElement.innerHTML = `
+                    <h4 class="text-2xl font-bold text-black">${c.title}</h4>
+                    <div class="mt-6 flex-grow grid grid-cols-1 gap-6 border-b border-gray-100 pb-6">
+                        <!-- Desafio -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 flex-shrink-0 brand-gradient-bg rounded-full flex items-center justify-center">
+                                <svg class="w-6 h-6 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 21v-4m0 0V5a2 2 0 012-2h6.5l1 1H21l-3 6 3 6H8.5l-1-1H5a2 2 0 00-2 2z"></path></svg>
+                            </div>
+                            <div>
+                                <p class="font-bold font-arimo text-black">Desafio:</p>
+                                <p class="font-arimo text-sm text-gray-600">${c.desafio}</p>
+                            </div>
+                        </div>
+                        <!-- Ação -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 flex-shrink-0 brand-gradient-bg rounded-full flex items-center justify-center">
+                                 <svg class="w-6 h-6 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                            </div>
+                            <div>
+                                <p class="font-bold font-arimo text-black">Ação:</p>
+                                <p class="font-arimo text-sm text-gray-600">${c.acao}</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-6 bg-gray-50 rounded-xl p-4">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 flex-shrink-0 bg-white rounded-full flex items-center justify-center brand-box">
+                                 <svg class="w-6 h-6 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                            </div>
+                            <div>
+                                <p class="font-bold font-arimo text-black">Resultado:</p>
+                                <p class="font-arimo text-xl text-${c.color} font-black">${c.result}</p>
+                                <p class="font-arimo text-sm text-gray-600 mt-1">${c.resultadoDetalhado || ''}</p>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                casesGrid.appendChild(caseElement);
+            });
+
+
+            const projectsContainer = document.querySelector('#projetos .grid');
+            const projects = [
+                 {
+                    title: 'Panorama Brasileiro de Marketing de Produto',
+                    description: `
+                        <p class="font-arimo text-sm text-gray-600 mb-4">Iniciativa pioneira para mapear o mercado e criar a principal referência sobre a profissão de PMM no Brasil.</p>
+                        <ul class="space-y-2">
+                           <li class="flex items-start gap-2"><span class="text-brand-pink font-bold mt-1">&rarr;</span><span class="font-arimo text-sm text-gray-600">Pesquisa com +300 respondentes.</span></li>
+                           <li class="flex items-start gap-2"><span class="text-brand-pink font-bold mt-1">&rarr;</span><span class="font-arimo text-sm text-gray-600">+1.000 downloads do material.</span></li>
+                           <li class="flex items-start gap-2"><span class="text-brand-pink font-bold mt-1">&rarr;</span><span class="font-arimo text-sm text-gray-600">Apresentação dos insights no PMM Summit 2025.</span></li>
+                        </ul>
+                    `,
+                    link: 'https://drive.google.com/drive/folders/1pc_1Q5FjfsBNG-jPPEpvYL3dT9r6w359?NOME_COMPLETO=Desyre&email=desyreoliveira%40gmail.com&SMS=%2B5519997519909&submissionKey=cvt-sub-key-5ca53ef8f96cf8e59a32c7439cbfac9df5d75e49d87442483ad6ce56caf00024'
+                },
+                { 
+                    title: 'Participação no Podcast "Fala aí, PMM"', 
+                    description: `
+                        <p class="font-arimo text-sm text-gray-600 mb-4">Como convidada no podcast referência do setor, participei de um debate aprofundado sobre o mercado de Product Marketing, explorando os principais aprendizados e tendências do setor, incluindo:</p>
+                        <ul class="space-y-2">
+                           <li class="flex items-start gap-2"><span class="text-brand-pink font-bold mt-1">&rarr;</span><span class="font-arimo text-sm text-gray-600">Análise da 1ª edição do PMM Summit no Brasil.</span></li>
+                           <li class="flex items-start gap-2"><span class="text-brand-pink font-bold mt-1">&rarr;</span><span class="font-arimo text-sm text-gray-600">Comentários sobre os dados do Panorama PMM 2025.</span></li>
+                           <li class="flex items-start gap-2"><span class="text-brand-pink font-bold mt-1">&rarr;</span><span class="font-arimo text-sm text-gray-600">Reflexões sobre a atuação e o futuro do PMM.</span></li>
+                        </ul>
+                    `, 
+                    link: 'https://open.spotify.com/episode/5G9KCW7NoS4fmO3jsR3Yob?si=XA5uMEx4SpCC3Iqc_oZ0Jg&nd=1&dlsi=1bf341752b4844a5' 
+                },
+                { 
+                    title: 'Palestrante e Co-organizadora do PMM Summit Brazil 2025',
+                    logo: 'https://www.productmarketingalliance.com/content/images/2024/08/PMA-FULL-LOGO-PRIMARY--ON-WHITE--1.png',
+                    description: '<p class="font-arimo text-sm text-gray-600">Atuei como co-organizadora e palestrante na 1ª edição do PMM Summit no Brasil, realizado pela Product Marketing Alliance (PMA), a maior escola de Marketing de Produto do mundo. No painel "The State of Product Marketing in Brazil", apresentei os insights da pesquisa "Panorama Brasileiro de Marketing de Produto 2025".</p>',
+                    link: 'https://world.productmarketingalliance.com/location/brazil'
+                },
+                { 
+                    title: 'Live: Usando IA no dia a dia do PMM', 
+                    description: `
+                        <p class="font-arimo text-sm text-gray-600 mb-4">Como uma iniciativa da comunidade <strong>Elas que Lançam</strong>, conduzi esta live ao lado da referência em PMM, Cassiane Vilvert, para desmistificar e apresentar aplicações práticas de IA na rotina de Marketing de Produto, cobrindo:</p>
+                        <ul class="space-y-2">
+                           <li class="flex items-start gap-2"><span class="text-brand-pink font-bold mt-1">&rarr;</span><span class="font-arimo text-sm text-gray-600">Ferramentas e técnicas para otimizar tarefas diárias.</span></li>
+                           <li class="flex items-start gap-2"><span class="text-brand-pink font-bold mt-1">&rarr;</span><span class="font-arimo text-sm text-gray-600">Boas práticas para garantir o uso ético e estratégico da IA.</span></li>
+                           <li class="flex items-start gap-2"><span class="text-brand-pink font-bold mt-1">&rarr;</span><span class="font-arimo text-sm text-gray-600">Como a IA pode potencializar a análise de dados e a tomada de decisão.</span></li>
+                        </ul>
+                    `, 
+                    link: 'https://drive.google.com/file/d/1tih6RqzW6YeoW8EBG03hGcQyVOOK7qGh/view' 
+                },
+                 { 
+                    title: 'Criação de Sales Deck para BRQ',
+                    logo: 'https://awsmp-logos.s3.amazonaws.com/seller-dg4nuqezq7kmi/d457933c89fb0ee4490d5972d3a01847.png',
+                    description: `
+                        <p class="font-arimo text-sm text-gray-600 mb-4">Atuação como freelancer na criação de conteúdos comerciais estratégicos para apoiar a transição da empresa para um novo posicionamento de mercado. O trabalho envolveu:</p>
+                         <ul class="space-y-2">
+                           <li class="flex items-start gap-2"><span class="text-brand-pink font-bold mt-1">&rarr;</span><span class="font-arimo text-sm text-gray-600">Desenvolvimento de apresentações e materiais de apoio para vendas.</span></li>
+                           <li class="flex items-start gap-2"><span class="text-brand-pink font-bold mt-1">&rarr;</span><span class="font-arimo text-sm text-gray-600">Tradução do novo posicionamento em mensagens claras e consistentes.</span></li>
+                           <li class="flex items-start gap-2"><span class="text-brand-pink font-bold mt-1">&rarr;</span><span class="font-arimo text-sm text-gray-600">Estruturação de conteúdos para suportar o lançamento de novas ofertas.</span></li>
+                        </ul>
+                    `,
+                    link: null
+                },
+                { 
+                    title: 'Criação de casos de uso para Gemini for Workspace',
+                    logo: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/1200px-Google_2015_logo.svg.png',
+                    description: '<p class="font-arimo text-sm text-gray-600">Desenvolvimento de casos de uso por áreas de negócios e verticais para aplicação de IA em ambientes corporativos, em colaboração com liderança executiva da Google. Os materiais exploraram cenários práticos de como o Gemini for Workspace pode gerar valor em produtividade, colaboração e inovação.</p>',
+                    link: null
+                }
+            ].map(p => {
+                const projectEl = document.createElement('div');
+                projectEl.className = `bg-white p-8 rounded-2xl brand-box flex flex-col`;
+                
+                let logoHtml = '';
+                if(p.logo) {
+                    logoHtml = `<div class="mb-4"><img src="${p.logo}" alt="Logo do parceiro" class="h-8 w-auto"></div>`;
+                }
+                
+                let buttonHtml = '';
+                if(p.link) {
+                    buttonHtml = `<a href="${p.link}" target="_blank" rel="noopener noreferrer" class="mt-6 inline-block bg-brand-green text-white px-6 py-2 rounded-full font-bold brand-box self-start">
+                        Ver mais
+                    </a>`;
+                }
+
+                projectEl.innerHTML = `
+                    ${logoHtml}
+                    <h4 class="text-xl font-bold text-black">${p.title}</h4>
+                    <div class="mt-2 flex-grow">${p.description}</div>
+                    ${buttonHtml}
+                `;
+                return projectEl;
+            });
+            
+            projectsContainer.className = 'mt-16 grid grid-cols-1 md:grid-cols-3 gap-8';
+
+            projects.forEach(projectEl => projectsContainer.appendChild(projectEl));
+
+        });
+    </script>
+</body>
+</html>
+
